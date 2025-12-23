@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Landing Instagram</title>
+  <meta name="description" content="Landing page professionale ottimizzata per Instagram.">
+
+  <!-- Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- HERO -->
+<section class="hero">
+  <h1>Trasforma i follower in clienti reali</h1>
+  <p>Landing page ultra-veloce ottimizzata per Instagram</p>
+  <a href="#contatti" class="btn">Richiedi info</a>
+</section>
+
+<!-- TRUST -->
+<section class="trust">
+  <p>✔ Mobile-first ✔ Caricamento istantaneo ✔ Dominio personalizzato</p>
+</section>
+
+<!-- PROBLEMA / SOLUZIONE -->
+<section class="problem">
+  <h2>Il problema</h2>
+  <p>Link in bio generici che non convertono.</p>
+
+  <h2>La soluzione</h2>
+  <p>Una landing dedicata che guida l’utente all’azione.</p>
+</section>
+
+<!-- SERVIZI -->
+<section class="services">
+  <h2>Cosa ottieni</h2>
+  <ul>
+    <li>Design su misura</li>
+    <li>Velocità 90+ Lighthouse</li>
+    <li>CTA chiare</li>
+  </ul>
+</section>
+
+<!-- BENEFICI -->
+<section class="benefits">
+  <h2>Perché funziona</h2>
+  <p>Ogni sezione è pensata per convertire traffico social in contatti.</p>
+</section>
+
+<!-- TESTIMONIANZE -->
+<section class="testimonials">
+  <h2>Cosa dicono</h2>
+  <blockquote>
+    "Ho raddoppiato i contatti in una settimana."
+  </blockquote>
+</section>
+
+<!-- CTA FINALE -->
+<section class="cta">
+  <h2>Pronto a fare il salto?</h2>
+  <a href="#contatti" class="btn">Contattami</a>
+</section>
+
+<!-- CONTATTI -->
+<section id="contatti" class="contact">
+  <p>Scrivimi su Instagram o WhatsApp</p>
+</section>
+
+<footer>
+  <p>© 2025 - Landing HTML</p>
+</footer>
+
+</body>
+</html>
